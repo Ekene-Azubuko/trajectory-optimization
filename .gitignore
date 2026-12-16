@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+verification.json
+input_image.jpg
+.DS_Store
